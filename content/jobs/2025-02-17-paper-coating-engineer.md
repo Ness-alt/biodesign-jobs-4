@@ -1,7 +1,7 @@
 ---
 title: Paper & Coating Engineer
 date: '2025-02-17T00:00:00.000Z'
-validThrough: '2027-01-01T13:30:59.425Z'
+validThrough: '2027-01-02T19:33:42.609Z'
 draft: false
 employmentType: FULL_TIME
 company: Notpla
