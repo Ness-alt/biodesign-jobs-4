@@ -1,7 +1,7 @@
 ---
 title: Controls Engineer
 date: '2025-04-02T00:00:00.000Z'
-validThrough: '2027-01-02T19:33:42.616Z'
+validThrough: '2027-01-03T23:08:15.157Z'
 draft: false
 employmentType: FULL_TIME
 company: MycoWorks
