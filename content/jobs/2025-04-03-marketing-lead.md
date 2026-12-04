@@ -1,7 +1,7 @@
 ---
 title: Marketing Lead
 date: '2025-04-03T00:00:00.000Z'
-validThrough: '2027-01-03T23:08:15.156Z'
+validThrough: '2027-01-04T12:22:21.952Z'
 draft: false
 employmentType: FULL_TIME
 company: Synonym
