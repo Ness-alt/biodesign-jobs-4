@@ -1,7 +1,7 @@
 ---
 title: Account Manager
 date: '2025-04-07T00:00:00.000Z'
-validThrough: '2027-01-07T05:37:11.555Z'
+validThrough: '2027-01-08T09:18:18.245Z'
 draft: false
 employmentType: FULL_TIME
 company: Shellworks
